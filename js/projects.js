@@ -66,20 +66,20 @@ const PROJECTS = [
     cardText: "A sensor-based water dispenser that pours the right amount of liquid for any cup, no matter its size.",
     cardTools: "Solidworks, laser cutting, 3D printing",
     image: "images/water_dispenser.png",
-    team: "3",
+    team: "4",
     role: "Integration Lead",
-    tools: "Solidworks, laser cutting, 3D printing",
+    tools: "SolidWorks, laser cutting, Arduino, time-of-flight sensing, feedback control",
     story: {
       challenge: "Build an automatic water filling station that detects a container’s height and fills it just below the rim, without the user having to select a size.",
-      did: "As Integration Lead, I’m responsible for assembling the sensor, pump, and frame and running experiments to check how the components work together.",
-      hard: "Measuring the water level has been the biggest challenge so far. Our sensor consistently detects the bottle rim, but readings inside the bottle are too scattered to reliably track the water surface.",
-      ended: "IN PROGRESS",
-      again: "IN PROGRESS"
+      did: "As Integration Lead, I handled subsystem assembly, integration, and experimental testing. Our team built a laser-cut plywood tower holding a time-of-flight sensor, an Arduino, and a pump, plus a feedback controller that fills the bottle to 15 mm below the rim.",
+      hard: "Sensing the water level was the hardest part. While the pump runs, its jet churns the surface and the sensor reads the water too deep, by up to about 40 mm. The error fades a few seconds after the pump stops, so our final controller pauses the pump to take a calm reading before it stops.",
+      ended: "It works! The final controller filled a 1250 mL bottle from empty in 80 s and from half full in 55 s, ending about 3 mm from the target by the sensor's own reading (the tolerance was 12.7 mm), with no spill. It also worked live at Demo Day. It only works with opaque bottles, because the sensor can't see the water through a clear one.",
+      again: "I'd find a way to read the water level while the pump is running, such as a tube that ends below the water line, so the pump wouldn't have to pause. Testing disturbance rejection and a second bottle is the next step."
     },
     stats: [
-      { label: "Dispense Accuracy", value: "Testing pending" },
-      { label: "Cup Sizes Tested", value: "Fill testing pending" },
-      { label: "Dispense Time", value: "Testing pending" }
+      { label: "Dispense Accuracy", value: "Within 3 mm of the target" },
+      { label: "Bottles Tested", value: "1 bottle (1250 mL)" },
+      { label: "Dispense Time", value: "80 s from empty, 55 s half full" }
     ],
     photos: [
       { src: "images/dispenser.png", label: "", caption: "The completed dispenser prototype." },
