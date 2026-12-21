@@ -66,7 +66,7 @@ const PROJECTS = [
     cardText: "An automatic bottle filling station that measures the water level and fills a bottle to just below the rim, without the user having to choose a size.",
     cardTools: "SolidWorks, laser cutting, Arduino, feedback control",
     image: "images/water_dispenser.png",
-    team: "4",
+    team: "3",
     role: "Integration Lead",
     tools: "SolidWorks, laser cutting, Arduino, time-of-flight sensing, feedback control",
     story: {
@@ -119,6 +119,39 @@ const PROJECTS = [
       /*{ src: "images/projects/leslie-speaker/photo-2.jpg", label: "", caption: "CAD of the gear system and rotating drum." },*/
       { video: "images/speaker.mp4", src: "", label: "", caption: "Testing." }
       /*{ src: "images/projects/leslie-speaker/photo-4.jpg", label: "", caption: "Optional: an early sketch shows how you think before the CAD.", wide: true }*/
+    ]
+  },
+
+  {
+    id: "egg-drop",
+    file: "egg_drop_lander.proj",
+    title: "Under Eggineered",
+    summary: "Our entry for the Egg Drop Suspension Design Challenge: a lander with four spring-damper legs, modeled as a mass-spring-damper system.",
+    course: "ES125",
+    sub: "ES125 | Egg drop suspension",
+    cardText: "A spring damper suspension lander for an egg drop challenge. I did the vibration calculations and the egg survived a 2 ft drop.",
+    cardTools: "3D printing, vibration modeling, calculations",
+    image: "images/eggdropfinal.png",
+    team: "4",
+    role: "Calculations",
+    tools: "3D printing, vibration modeling, calculations",
+    story: {
+      challenge: "Design a suspension that protects an egg when its lander is dropped.",
+      did: "I did calculations for our model. As a team of four, we simplified a complex suspension idea into four spring-damper legs and modeled the lander as a mass-spring-damper system, working out its equivalent stiffness and damping, impact speed, and predicted acceleration.",
+      hard: "The calculations were the hardest part. I had to work out how four angled spring-damper legs act together, as an equivalent stiffness and damping, and turn that into equations of motion for the lander.",
+      ended: "The egg survived a 2 ft drop. Our model was set up for a 5 ft drop and predicted an overdamped response (damping ratio 1.47) with an initial acceleration of about 60 g.",
+      again: "I'd test a version with less damping, or none at all, to see how much the dampers really help. Our model showed the system was overdamped (damping ratio 1.47), so it's possible we didn't need as much damping as we used."
+    },
+    stats: [
+      { label: "Tested Drop Height", value: "2 ft (egg survived)" },
+      { label: "Damping Ratio", value: "1.47 (overdamped)" },
+      { label: "Predicted Acceleration", value: "About 60 g (5 ft drop)" }
+    ],
+    photos: [
+      { src: "images/eggdropfinal.png", label: "", caption: "The finished lander: a plywood base, four spring dampers, and an acrylic top plate." },
+      /*{ src: "images/projects/egg-drop/photo-2.jpg", label: "[PHOTO: the 3D-printed parts]", caption: "The 3D-printed parts I made." },
+      { src: "images/projects/egg-drop/photo-3.jpg", label: "[IMAGE: the calculations]", caption: "The model: equivalent stiffness and damping, impact speed, and the equations of motion." },
+      { src: "images/projects/egg-drop/photo-4.jpg", label: "[PHOTO: building process]", caption: "Assembling and testing the lander.", wide: true }*/ 
     ]
   },
 
