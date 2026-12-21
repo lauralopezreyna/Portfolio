@@ -155,6 +155,39 @@ const PROJECTS = [
     ]
   },
 
+    {
+    id: "sundial",
+    file: "sundial.sldprt",
+    title: "Sun-Shaped Sundial",
+    summary: "A sun-shaped sundial designed in SolidWorks for the latitude of Cambridge, Massachusetts.",
+    course: "ES55",
+    sub: "ES55 | Industrial design",
+    cardText: "A sun-shaped sundial with curved rays, designed in SolidWorks for Cambridge, Massachusetts, with the gnomon angled at 42.4° to match the latitude.",
+    cardTools: "SolidWorks, splines, concept screening, prototyping",
+    image: "images/projects/sundial/card.png",
+    team: "Individual",
+    role: "Everything: concepts, CAD, and a low-fidelity prototype",
+    tools: "SolidWorks (splines), plasticine prototyping",
+    story: {
+      challenge: "Design a sundial that is accurate, readable, stable, and nice to look at, so customers could both use it and display it.",
+      did: "I came up with three concepts (a traditional circular pocket sundial, a vertical sundial, and a sun-shaped one), screened them on portability, function, appearance, and ease of manufacturing, and chose the sun shape. I modeled it in SolidWorks with a 5 in face, curved rays drawn with splines, and a 1.5 in gnomon angled at 42.4°. I then made a plasticine prototype to think through how it would be made.",
+      hard: "Drawing the curved rays with splines was the hardest part. I hadn't used that SolidWorks feature before, and it took some practice.",
+      ended: "I finished the CAD design and a low-fidelity plasticine prototype, and concluded that 3D printing would be the best way to make it, since the curved rays could be printed straight from the CAD model without a mold.",
+      again: "I'd make the gnomon adjustable with a hinge, but the hour markings would also have to change, so I'd design swappable faces for different latitudes. For now I kept it fixed to keep the design simple."
+    },
+    stats: [
+      { label: "Face Diameter", value: "5 in" },
+      { label: "Gnomon", value: "1.5 in tall, 42.4°" },
+      { label: "Designed For", value: "Cambridge, MA" }
+    ],
+    photos: [
+      { src: "images/projects/sundial/photo-1.jpg", label: "[IMAGE: CAD model]", caption: "SolidWorks model of the sun-shaped sundial." },
+      { src: "images/projects/sundial/photo-2.jpg", label: "[PHOTO: plasticine prototype]", caption: "The low-fidelity plasticine prototype." },
+      { src: "images/projects/sundial/photo-3.jpg", label: "[IMAGE: concept sketches]", caption: "The three concepts I compared." },
+      { src: "images/projects/sundial/photo-4.jpg", label: "[IMAGE: the gnomon]", caption: "The gnomon, angled at 42.4° for Cambridge.", wide: true }
+    ]
+  },
+
   {
     id: "portafilter-teardown",
     file: "portafilter_teardown.pdf",
