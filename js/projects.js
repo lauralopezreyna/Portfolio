@@ -83,8 +83,8 @@ const PROJECTS = [
     ],
     photos: [
       { src: "images/ece155water.jpg", label: "", caption: "The completed dispenser prototype." },
-      /*{ src: "images/projects/water-dispenser/photo-2.jpg", label: "", caption: "The design behind the dispenser." },
-      { src: "images/projects/water-dispenser/photo-3.jpg", label: "", caption: "Testing with different cup sizes." },
+      { src: "images/ece155demo.mp4", label: "", caption: "The station fills a bottle on its own. The LED ring at the top shows the fill arc, then blue during the calm check, then green when done. 37 s." },
+      /*{ src: "images/projects/water-dispenser/photo-3.jpg", label: "", caption: "Testing with different cup sizes." },
       { src: "images/projects/water-dispenser/photo-4.jpg", label: "", caption: "Prototype phase", wide: true }*/
     ]
   },
