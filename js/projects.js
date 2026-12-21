@@ -60,11 +60,11 @@ const PROJECTS = [
     id: "water-dispenser",
     file: "water_dispenser.proj",
     title: "Water Dispenser Sensor",
-    summary: "A sensor-based dispenser that fills any cup with the right amount of liquid, whatever its size.",
-    course: "ES155",
-    sub: "ES155 | In progress",
-    cardText: "A sensor-based water dispenser that pours the right amount of liquid for any cup, no matter its size.",
-    cardTools: "Solidworks, laser cutting, 3D printing",
+    summary: "An automatic filling station that measures the water height in a bottle and fills it to 15 mm below the rim, without the user choosing a size.",
+    course: "ECE155",
+    sub: "ECE155 | Finished",
+    cardText: "An automatic bottle filling station that measures the water level and fills a bottle to just below the rim, without the user having to choose a size.",
+    cardTools: "SolidWorks, laser cutting, Arduino, feedback control",
     image: "images/water_dispenser.png",
     team: "4",
     role: "Integration Lead",
@@ -82,7 +82,7 @@ const PROJECTS = [
       { label: "Dispense Time", value: "80 s from empty, 55 s half full" }
     ],
     photos: [
-      { src: "images/dispenser.png", label: "", caption: "The completed dispenser prototype." },
+      { src: "images/ece155water.jpg", label: "", caption: "The completed dispenser prototype." },
       /*{ src: "images/projects/water-dispenser/photo-2.jpg", label: "", caption: "The design behind the dispenser." },
       { src: "images/projects/water-dispenser/photo-3.jpg", label: "", caption: "Testing with different cup sizes." },
       { src: "images/projects/water-dispenser/photo-4.jpg", label: "", caption: "Prototype phase", wide: true }*/
