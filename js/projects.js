@@ -214,10 +214,10 @@ const PROJECTS = [
       { label: "Designed For", value: "Cambridge, MA" }
     ],
     photos: [
-      { src: "images/projects/sundial/photo-1.jpg", label: "[IMAGE: CAD model]", caption: "SolidWorks model of the sun-shaped sundial." },
-      { src: "images/projects/sundial/photo-2.jpg", label: "[PHOTO: plasticine prototype]", caption: "The low-fidelity plasticine prototype." },
-      { src: "images/projects/sundial/photo-3.jpg", label: "[IMAGE: concept sketches]", caption: "The three concepts I compared." },
-      { src: "images/projects/sundial/photo-4.jpg", label: "[IMAGE: the gnomon]", caption: "The gnomon, angled at 42.4° for Cambridge.", wide: true }
+      { src: "images/sundial-top.png", label: "", caption: "Top view of the dial, with hour lines from 6 to 6 and the gnomon." },
+      { video: "images/projects/sundial/sundial_vid.mp4", src: "", label: "", caption: "" },
+      { src: "images/sundial-angled1.png", label: "", caption: "The sun-shaped plate with the dial and gnomon." },
+      { src: "images/sundial-angled2.png", label: "", caption: "A second angle showing the plate's thickness and the flame edge." }
     ]
   },
 
