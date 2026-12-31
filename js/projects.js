@@ -56,6 +56,39 @@ const PROJECTS = [
     ]
   },
 
+    {
+    id: "origami-telescope",
+    file: "origami_telescope.proj",
+    title: "Origami Telescope Support Panel",
+    summary: "A folding origami-style panel concept for a space-telescope support, built from eight rhombic panels joined by interleaved knuckle hinges.",
+    course: "ES55",
+    sub: "ES55 | CAD and fold test",
+    cardText: "A foldable origami-inspired panel for a space-telescope support, modeled in SolidWorks with interleaved knuckle hinges.",
+    cardTools: "SolidWorks, engineering drawings, assembly mates",
+    image: "images/telescope_fold4.png",
+    team: "1",
+    role: "Designer",
+    tools: "SolidWorks, engineering drawings, assembly mates, hinge design",
+    story: {
+      challenge: "Design a lightweight sandwich panel for a space-telescope support that can fold, using an origami pattern of rigid panels joined by hinges.",
+      did: "I modeled the panels and hinges in SolidWorks. The sheet is a 2 by 4 layout of 100 mm rhombic panels with a 70° corner, 2 mm thick, joined by interleaved knuckle hinges: 8 mm knuckles, 9.7 mm long, four per edge, on 2 mm pins. That comes to 80 knuckles on 10 hinge lines. I also made the dimensioned drawings.",
+      hard: "Getting the sheet to fold. My first layout looked right when flat but could not fold, because the hinge pins did not meet at the vertices, so the panels had to slide along their pins by more than the hinge clearance allowed. I fixed it by straightening the shared seam and shifting the knuckle slots on each panel.",
+      ended: "I fixed the layout, and the 8-panel sheet assembles with the knuckles interleaved and no overlap. In the full SolidWorks assembly, the hinges would not all fold together, which I think comes from how SolidWorks handles closed hinge loops in its mates. To check the design itself, I built a 4-panel version, and it folds around the shared vertex with the knuckles staying interleaved.",
+      again: "I'd run the full 8-panel sheet as a motion study, possibly with a different mate setup or simulation tool, and build a physical prototype to confirm the fold."
+    },
+    stats: [
+      { label: "Panels", value: "8 parallelogram panels, 100 mm edges, 70° corner" },
+      { label: "Hinges", value: "10 hinge lines, 80 interleaved knuckles" },
+      { label: "Knuckle Size", value: "8 mm, 9.7 mm long, on 2 mm pins" }
+    ],
+    photos: [
+      { src: "images/telescope_8panel.png", label: "", caption: "The full 8-panel sheet in SolidWorks, with every hinge's knuckles interleaved." },
+      { video: "images/telescope_hinge_closeup.mp4", src: "", label: "", caption: "Close-up of the knuckle hinges folding. The knuckles from neighboring panels alternate along each pin." },
+      { src: "images/telescope_fold4.png", label: "", caption: "A 4-panel unit folding at the shared vertex." },
+      { video: "images/telescope_8panel.mp4", src: "", label: "", caption: "The 8-panel sheet closing in SolidWorks. Not every hinge folds, because of how the mates solve; the 4-panel unit above checks the fold." }
+    ]
+  },
+
   {
     id: "water-dispenser",
     file: "water_dispenser.proj",
