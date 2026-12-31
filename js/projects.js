@@ -215,7 +215,7 @@ const PROJECTS = [
     ],
     photos: [
       { src: "images/sundial_topview.png", label: "", caption: "Top view of the dial, with hour lines from 6 to 6 and the gnomon." },
-      { video: "images/projects/sundial/sundial_vid.mp4", src: "", label: "", caption: "" },
+      { video: "images/sundial_vid.mp4", src: "", label: "", caption: "" },
       { src: "images/angled_view1.png", label: "", caption: "The sun-shaped plate with the dial and gnomon." },
       { src: "images/iangled_view2.png", label: "", caption: "A second angle showing the plate's thickness and the flame edge." }
     ]
