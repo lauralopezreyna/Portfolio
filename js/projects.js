@@ -197,7 +197,7 @@ const PROJECTS = [
     sub: "ES55 | Industrial design",
     cardText: "A sun-shaped sundial with curved rays, designed in SolidWorks for Cambridge, Massachusetts, with the gnomon angled at 42.4° to match the latitude.",
     cardTools: "SolidWorks, splines, concept screening, prototyping",
-    image: "images/sundial_top.png",
+    image: "images/sundial_topview.png",
     team: "Individual",
     role: "Everything: concepts, CAD, and a low-fidelity prototype",
     tools: "SolidWorks (splines), plasticine prototyping",
