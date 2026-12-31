@@ -95,7 +95,7 @@ const PROJECTS = [
     title: "Water Dispenser Sensor",
     summary: "An automatic filling station that measures the water height in a bottle and fills it to 15 mm below the rim, without the user choosing a size.",
     course: "ECE155",
-    sub: "ECE155 | Finished",
+    sub: "ECE155",
     cardText: "An automatic bottle filling station that measures the water level and fills a bottle to just below the rim, without the user having to choose a size.",
     cardTools: "SolidWorks, laser cutting, Arduino, feedback control",
     image: "images/water_dispenser.png",
@@ -197,7 +197,7 @@ const PROJECTS = [
     sub: "ES55 | Industrial design",
     cardText: "A sun-shaped sundial with curved rays, designed in SolidWorks for Cambridge, Massachusetts, with the gnomon angled at 42.4° to match the latitude.",
     cardTools: "SolidWorks, splines, concept screening, prototyping",
-    image: "images/projects/sundial/card.png",
+    image: "images/sundial_top.png",
     team: "Individual",
     role: "Everything: concepts, CAD, and a low-fidelity prototype",
     tools: "SolidWorks (splines), plasticine prototyping",
@@ -214,10 +214,10 @@ const PROJECTS = [
       { label: "Designed For", value: "Cambridge, MA" }
     ],
     photos: [
-      { src: "images/sundial-top.png", label: "", caption: "Top view of the dial, with hour lines from 6 to 6 and the gnomon." },
+      { src: "images/sundial_topview.png", label: "", caption: "Top view of the dial, with hour lines from 6 to 6 and the gnomon." },
       { video: "images/projects/sundial/sundial_vid.mp4", src: "", label: "", caption: "" },
-      { src: "images/sundial-angled1.png", label: "", caption: "The sun-shaped plate with the dial and gnomon." },
-      { src: "images/sundial-angled2.png", label: "", caption: "A second angle showing the plate's thickness and the flame edge." }
+      { src: "images/angled_view1.png", label: "", caption: "The sun-shaped plate with the dial and gnomon." },
+      { src: "images/iangled_view2.png", label: "", caption: "A second angle showing the plate's thickness and the flame edge." }
     ]
   },
 
